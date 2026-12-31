@@ -13,7 +13,7 @@
 1. Откройте приложение **jinsb** на iPhone.
 2. Перейдите во вкладку **Sources** → нажмите **`+`**.
 3. Вставьте ссылку на репозиторий:
-   `https://github.io`
+   `https://tirzuu.github.io/tweak/source.json`
 4. Скачайте **RoundIcons**, включите его на вкладке **Tweaks** и нажмите **Inject**.
 
 ## 📸 Скриншот
